@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "623029438370",
+    "project_id": "unitrack-24bdc",
+    "storage_bucket": "unitrack-24bdc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623029438370:android:b880d7aa295ad53e3114fb",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCO3jky1o7bViflFtNrB6DmZHH_TcH-J1I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
